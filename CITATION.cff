@@ -5,6 +5,7 @@ type: software
 authors:
   - family-names: Matias
     given-names: Gustavo de Souza
+    orcid: "https://orcid.org/0000-0002-9490-2632"
     affiliation: "Universidade Estadual do Paraná (Unespar) — Programa de Pós-Graduação em Ambientes Litorâneos e Insulares (PALI)"
 version: 1.0.0
 date-released: 2026-12-04
