@@ -1,0 +1,20 @@
+# Python / notebooks
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+# Colab / Drive / dados (não versionar dados brutos nem credenciais)
+*.nc
+*.tif
+*.tiff
+*.zip
+*.csv
+*.xlsx
+/content/
+credentials*.json
+service-account*.json
+.env
+.ipynb_checkpoints/
+
+# Arquivo local (duplicatas) — nao versionar
+_arquivo/

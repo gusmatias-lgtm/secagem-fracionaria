@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Secagem fracionária e física-informada: modelagem de secagem em camada fina, secagem intermitente de trigo e gêmeo digital de NO2 para Paranaguá–Antonina"
+message: "Se usar este código, cite-o conforme abaixo."
+type: software
+authors:
+  - family-names: Matias
+    given-names: Gustavo de Souza
+    affiliation: "Universidade Estadual do Paraná (Unespar) — Programa de Pós-Graduação em Ambientes Litorâneos e Insulares (PALI)"
+version: 1.0.0
+date-released: 2026-12-04
+license: MIT
+keywords:
+  - secagem
+  - cálculo fracionário
+  - física-informada
+  - PINN
+  - gêmeo digital
+  - NO2
+  - TROPOMI
+  - trigo
+repository-code: "https://github.com/gusmatias-lgtm/secagem-fracionaria"
